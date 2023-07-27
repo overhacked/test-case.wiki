@@ -8,3 +8,16 @@ fn tested_function(s: &str) -> &str {
     todo!()
 }
 ```
+
+[Matrix](Matrix-Syntax) Example:
+
+```rust
+#[test_matrix(
+    ["maybe", "works"],
+    1..=10
+    ==> "expected result"
+)]
+fn tested_function(a: &str, b: u16) {
+    todo!()
+}
+```
